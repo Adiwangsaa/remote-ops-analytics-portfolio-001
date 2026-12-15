@@ -1,0 +1,9 @@
+# Private interview scripts, outreach drafts & personal notes (keep local)
+**/job_search_assets.md
+job_search_assets.md
+
+# Office / OS temporary files
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
